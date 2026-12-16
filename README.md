@@ -4,6 +4,26 @@
 
 Its initial target is **Meta Quest**, while the architecture should remain suitable for additional XR platforms later.
 
+### Install
+
+In Unity open Window > Package Manager > + > Add package from git URL and enter the URL with the version tag:
+
+```text
+https://github.com/IT-Kamianets/3d-unity-xr.git#v0.1.0
+```
+
+or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
+
+```json
+{
+  "dependencies": {
+    "com.itkamianets.3d-unity-xr": "https://github.com/IT-Kamianets/3d-unity-xr.git#v0.1.0"
+  }
+}
+```
+
+The versions are the tags `v<version>`, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-xr/releases) with their changelog. The repository has no tag yet: the first release creates `v0.1.0`. Unity needs 6000.6 or newer.
+
 ### Logic
 
 This package brings the generic interaction capabilities of the engine into VR/MR.
