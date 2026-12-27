@@ -1,6 +1,6 @@
 {
   "name": "com.itkamianets.3d-unity-xr",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "displayName": "IT-Kamianets 3D Engine: Unity XR",
   "description": "XR for the IT-Kamianets 3D Engine: a VR rig that follows a character (headset camera, controller hands, snap/smooth turn, comfort vignette, room-scale steps), controller pointing at world-space UI, headset status. OpenXR-ready; product-independent.",
   "unity": "6000.7",
