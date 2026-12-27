@@ -5,7 +5,7 @@ two controller hands on a character, comfort options (snap and smooth turn, vign
 VR helpers for menus. Vendor-neutral: no Meta SDK and no XR plug-in inside; the game picks the runtime (OpenXR),
 and the rig reads the headset and controllers through `3d-unity-input` (`EngineInput.Default`). Namespace
 `ITKamianets.Engine.XR`, assembly `ITKamianets.Engine.XR` (Runtime), `ITKamianets.Engine.XR.Editor` (Editor, no
-code yet). Unity 6000.6. Version in `package.json`.
+code yet). Unity 6000.7. Version in `package.json`.
 
 Depends on `3d-unity-core`, `3d-unity-input`, `3d-unity-character`, the Input System, `uGUI` and the XR module.
 `HandSide` comes from `3d-unity-input`. The VR walking and turning logic is not here: it is in
@@ -59,7 +59,7 @@ Depends on `3d-unity-core`, `3d-unity-input`, `3d-unity-character`, the Input Sy
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request, and say so in it. VR behaviour (tracking, turning, crouching) needs
+in Unity 6000.7 before opening a pull request, and say so in it. VR behaviour (tracking, turning, crouching) needs
 a headset or the Device Simulator; say which one you used.
 
 ## Releasing
